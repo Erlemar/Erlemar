@@ -16,9 +16,9 @@ I'm an economist by education, and I moved into ML in 2017. Since then, I've wor
 
 ### Latest blog posts
 <!-- BLOG:START -->
+- [Top-10 ML papers I found interesting in 2026](https://andlukyane.com/blog/overview-of-2026-papers)
 - [Book Review: Reinforcement Learning for Large Language Models](https://andlukyane.com/blog/book-review-rl-for-llms)
 - [From CUDA and JAX to TorchTPU: Lessons from a Cayley Graph Solver](https://andlukyane.com/blog/cayley-graphs-and-torchtpu)
 - [Book Review: Hands-On Financial Trading with Python](https://andlukyane.com/blog/book-review-hands-on-financial-trading)
 - [Jeva: Rethinking System One Models from First Principles](https://andlukyane.com/blog/paper-review-jeva)
-- [Book Review: Beyond LLMs](https://andlukyane.com/blog/book-review-beyond-llms)
 <!-- BLOG:END -->
